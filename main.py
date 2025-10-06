@@ -5,7 +5,8 @@ class Car:
     Cenu auta udáváme v DPH
     """
     # Metoda (def funkce) je v třídách (class)
-    #je možnost kontroly vstupních dat které přijdou při instanci do objektu
+    # je možnost kontroly vstupních dat které přijdou při instanci do objektu
+    # self inicializuje, vyvolává vlastnost 
     def __init__(self, znacka: str, rok: int, model: str, barva: str, prevodovka: str, cena: float):
         self.znacka = str(znacka) #takhle se zajistí vstup pouze správných datových typů
         self.rok = int(rok)
@@ -17,6 +18,7 @@ class Car:
     
 
     def cena_bez_dph(self):
+        """Vypočítá cenu auta bez DPH"""
         return f" {self.cena * 0.79} Kč"
 
 
@@ -27,7 +29,8 @@ class Car:
         return f"Nazev auta: {self.znacka}\n Rok výroby: {self.rok}\n Model auta: {self.model}\n Barva vozidla: {self.barva}\n Typ převodovky: {self.prevodovka}\n Cena: {self.cena}Kč\n Cena bez DPH: {self.cena_bez_dph}"
  
     def priplatkova_vybava(self, vybava: str, cena_vybavy: float):
-        return f"Příplatková výbava: {vybava}, cena příplatkové výbavy je: {cena_vybavy} Kč, celková cena auta s příplatkovou výbavou je: {self.cena+self-cena_vybavy} "
+        """Přidá příplatkovou hodnotu výbavy k autu"""
+        return f"Příplatková výbava: {vybava}, cena příplatkové výbavy je: {cena_vybavy} Kč, celková cena auta s příplatkovou výbavou je: {self.cena+self+cena_vybavy} "
 
 
 #audi = Car("Audi", 1999, "A4", "Stříbrná", "Manuální", 45000)
@@ -47,10 +50,8 @@ seznam_aut = [
     Car("Mercedes-Benz", 2018, "K-Class", "Modrá", "Automat", 800000),
     Car("BMW", 2004, "M2", "Bílá", "Manuální", 200000)
 ]
-
-print(seznam_aut[0].znacka)
-
-
+  
+#print(seznam_aut[0].znacka)
 
 
 
@@ -58,7 +59,7 @@ print(seznam_aut[0].znacka)
 #print(skoda.model)
 #print(audi.Vypis())
 #print(skoda.Vypis())
-#print(skoda.cena*21 /100)
+#print(skoda.cena*0.79)
 #print(skoda.priplatkova_vybava("Metalíza", 15000))
 
 for auto in seznam_aut:
