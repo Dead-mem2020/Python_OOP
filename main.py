@@ -26,14 +26,14 @@ class Car:
         """
         Vypíše základní info o autu
         """
-        return f"Nazev auta: {self.znacka}\n Rok výroby: {self.rok}\n Model auta: {self.model}\n Barva vozidla: {self.barva}\n Typ převodovky: {self.prevodovka}\n Cena: {self.cena}Kč\n Cena bez DPH: {self.cena_bez_dph}"
+        return f"Nazev auta: {self.znacka}\n Rok výroby: {self.rok}\n Model auta: {self.model}\n Barva vozidla: {self.barva}\n Typ převodovky: {self.prevodovka}\n Cena: {self.cena}Kč\n Cena bez DPH: {self.cena_bez_dph()}"
  
     def priplatkova_vybava(self, vybava: str, cena_vybavy: float):
         """Přidá příplatkovou hodnotu výbavy k autu"""
         return f"Příplatková výbava: {vybava}, cena příplatkové výbavy je: {cena_vybavy} Kč, celková cena auta s příplatkovou výbavou je: {self.cena+self+cena_vybavy} "
 
 
-#audi = Car("Audi", 1999, "A4", "Stříbrná", "Manuální", 45000)
+#audi = Car("Audi", 1999, "A4", "Stříbrná", "Manuální", 45000) #instance
 #skoda = Car("Škoda", 2014, "Superb II", "Bílá", "Manuální", 310000)
 
 

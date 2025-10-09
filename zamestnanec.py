@@ -7,6 +7,8 @@
 
 class Zamestnanec:
     """Zadejte informace o zaměstnanci"""
+    # init = konstruktor
+    # pro volání lastnosti, potřeba je self
     def __init__(self, Id: int, jmeno: str, prijmeni: str, vek: int, pracovni_pozice: str, plat: int):
         self.Id = int(Id)
         self.jmeno = str(jmeno)
